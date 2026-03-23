@@ -1,0 +1,125 @@
+<html>
+<head>
+	<title>Micro Project</title>
+	<link rel="stylesheet" href="style_updated.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body
+{
+background-image:bg1.png;
+background-size:cover;
+background-repeat:no-repeat;
+}
+</style>
+
+</head>
+<body background="bg1.png">
+
+<input type="checkbox" id="popup-toggle" hidden checked>
+<div class="popup-overlay">
+	<div class="popup-box">
+		<h1>STUDENT HELP DESK</h1>
+		<p>WELCOME TO THE STUDENT HELP DESK PORTAL</p>
+		<label for="popup-toggle" class="close-btn">Enter Website</label>
+	</div>
+</div>
+
+<div class="header">
+<marquee><h1 align="middle" style="color:red;">STUDENT HELP DESK</h1></marquee>
+</div>
+<hr>
+
+<nav>
+<a href="index_updated.html" class="left">Home</a>
+<a href="help.html" class="center">Help</a>
+<a href="contact.html" class="right">Contact</a>
+</nav>
+<hr>
+
+<h3>This Help Desk is for</h3>
+<ol>
+<li>To provide a single point of contact for problem reporting.</li>
+<li>To reduce response time for student queries.</li>
+<li>To manage complaints efficiently.</li>
+</ol>
+<hr>
+
+<div class="main">
+	<div class="card">
+	<h3>Submit a ticket</h3>
+	
+	<form>
+		<center>
+		<label>Issue Category</label><br>
+		</center>
+		<select class="option">
+			<option value="Select">--Select Issue--</option>
+			<option value="Technical">Technical Issue</option>
+			<option value="Exam">Exam Related</option>
+			<option value="Fees">Fees Related</option>
+			<option value="Staff">Staff Related</option>
+			<option value="Other">Other</option>
+		</select><br><br>
+		<input type="text" class="other-input" placeholder="Please specify your issue"><br><br>
+
+		<center>
+		<label>Subject</label><br>
+		</center>
+		<input type="text" class="in1" placeholder="Enter Subject"><br><br>
+
+		<center>
+		<label>Description</label><br>
+		</center>
+		<textarea class="in2" placeholder="Describe your problem"></textarea><br><br>
+
+		<center>
+		<label>Attach File</label><br>
+		</center>
+		<input type="file"><br><br>
+
+		<div class="button">
+		<button type="submit">Submit</button>
+		</div>
+	</form>
+	</div>
+	
+	<div class="card">
+		<h2>Frequently Asked Questions</h2>
+		<ul type="square">
+			<li><a href="https://youtu.be/q6vVQeiSO7Q?si=0d5wCizC4CT2JXBz" target="_blank">How to Check Exam Results?</a></li>
+		</ul>
+	</div>
+</div>
+
+<div class="card">
+	<h2>Track Your Ticket</h2>
+	<table class="table" align="center" border="1" style="border-color:red">
+		<tr>
+			<th>Ticket ID</th>
+			<th>Subject</th>
+			<th>Status</th>
+		</tr>
+		<tr>
+			<td>#1023</td>
+			<td>Login Issue</td>
+			<td class="progress">In Progress</td>
+		</tr>
+		<tr>
+			<td>#1021</td>
+			<td>Exam result</td>
+			<td class="open">Open</td>
+		</tr>
+		<tr>
+			<td>#1018</td>
+			<td>Network Problem</td>
+			<td class="resolved">Resolved</td>
+		</tr>
+	</table>
+</div>
+
+<div class="footer">
+	<p>&#169; 2026 College Help Desk</p>
+</div>
+
+</body>
+</html>
